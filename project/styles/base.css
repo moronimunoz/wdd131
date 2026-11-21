@@ -1,6 +1,7 @@
 :root {
     --bg: #0b0d1a;
-    --surface: #161a2e;
+    --surface: rgba(22, 26, 46, 0.8);
+    /*#161a2e */
     --text: #e3e3e3;
     --accent: #7c9cff;
     --font-heading: "Montserrat", sans-serif;

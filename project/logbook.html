@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Record your night sky observations: choose an object, add the date, the equipment you used, a rating and your comments.">
+    <meta name="description"
+        content="Record your night sky observations: choose an object, add the date, the equipment you used, a rating and your comments.">
     <meta name="author" content="Moroni Muñoz">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,21 +44,21 @@
 
     <main>
         <h1>Observation log</h1>
-    
+
         <form id="logbook-form" class="contact-form" action="logbook-review.html" method="get">
-    
+
             <div class="field">
                 <label for="object">Object observed</label>
                 <!-- The options are added by logbook.js from universeObjects -->
                 <select id="object" name="object" required></select>
             </div>
-    
+
             <div class="field">
                 <label for="ob-date">Observation date</label>
                 <!-- The default value and the max date are set by logbook.js -->
                 <input type="date" id="ob-date" name="date" required>
             </div>
-    
+
             <fieldset class="field">
                 <legend>Equipment used</legend>
                 <div class="options">
@@ -66,7 +67,7 @@
                     <label><input type="checkbox" name="equipment" value="Telescope"> Telescope</label>
                 </div>
             </fieldset>
-    
+
             <fieldset class="field">
                 <legend>Rating (1 = poor, 5 = excellent)</legend>
                 <div class="options">
@@ -77,17 +78,18 @@
                     <label><input type="radio" name="rating" value="5" required> 5</label>
                 </div>
             </fieldset>
-    
+
             <div class="field">
                 <label for="message">Comments (optional)</label>
-                <textarea id="message" name="message" rows="4" maxlength="300" placeholder="What did you see?"></textarea>
+                <textarea id="message" name="message" rows="4" maxlength="300"
+                    placeholder="What did you see?"></textarea>
             </div>
-    
+
             <div class="field">
                 <label for="name">Your name (optional)</label>
                 <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name">
             </div>
-    
+
             <button type="submit">Record observation</button>
         </form>
     </main>
@@ -95,6 +97,7 @@
     <footer>
         <p>&copy; 2026 Moroni Muñoz • Last modification: <span id="last-modified"></span></p>
     </footer>
+
 </body>
 
 </html>
