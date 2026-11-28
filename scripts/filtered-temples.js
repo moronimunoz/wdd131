@@ -71,6 +71,21 @@ const temples = [
         dedicated: "1893, April, 6",
         area: 253015,
         imageUrl: "images/salt-lake-temple-75244-main.jpg"
+    },
+
+    {
+        templeName: "Billings Montana",
+        location: "Billings, Montana, United States",
+        dedicated: "1999, November, 20",
+        area: 33800,
+        imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/LDS_Temple,_Billings,_Montana.jpg"
+    },
+    {
+        templeName: "Newport Beach California",
+        location: "Newport Beach, California, United States",
+        dedicated: "2005, August, 28",
+        area: 17800,
+        imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Newport_beach_temple.jpg"
     }
 ];
 
