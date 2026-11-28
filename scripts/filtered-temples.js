@@ -49,8 +49,6 @@ const temples = [
         area: 116642,
         imageUrl: "https://content.churchofjesuschrist.org/templesldsorg/bc/Temples/photo-galleries/mexico-city-mexico/400x250/mexico-city-temple-exterior-1518361-wallpaper.jpg"
     },
-
-    // Three additional temples from your previous album.
     {
         templeName: "Buenos Aires Argentina",
         location: "Ciudad Evita, Buenos Aires, Argentina",
@@ -58,21 +56,6 @@ const temples = [
         area: 116642,
         imageUrl: "images/buenos-aires-argentina-temple-4087-main.jpg"
     },
-    {
-        templeName: "Córdoba Argentina",
-        location: "Córdoba, Argentina",
-        dedicated: "2015, May, 17",
-        area: 22000,
-        imageUrl: "images/cordoba-argentina-temple-11093-main.jpg"
-    },
-    {
-        templeName: "Salt Lake Utah",
-        location: "Salt Lake City, Utah, United States",
-        dedicated: "1893, April, 6",
-        area: 253015,
-        imageUrl: "images/salt-lake-temple-75244-main.jpg"
-    },
-
     {
         templeName: "Billings Montana",
         location: "Billings, Montana, United States",
