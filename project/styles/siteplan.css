@@ -1,0 +1,160 @@
+/* siteplan.css - styles for the site plan document
+   Uses the color schema and typography defined in base.css*/
+
+/* ---------- Page title ---------- */
+main>h1 {
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    margin-top: -1rem;
+    color: var(--accent);
+}
+
+/* ---------- Plan sections (cards) ---------- */
+.plan-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: var(--surface);
+    border-radius: 12px;
+}
+
+.plan-section ul,
+.plan-section ol {
+    padding-left: 1.25rem;
+}
+
+.plan-section li+li {
+    margin-top: 0.4rem;
+}
+
+/* ---------- Site name with logo ---------- */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.brand img {
+    width: 48px;
+    height: 48px;
+}
+
+.brand p {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.domain {
+    font-style: italic;
+}
+
+/* ---------- Color schema table ---------- */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    padding-bottom: 0.5rem;
+    text-align: left;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+th,
+td {
+    padding: 0.6rem;
+    text-align: left;
+    border-bottom: 1px solid var(--accent);
+    vertical-align: top;
+}
+
+.swatch {
+    display: inline-block;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.5rem;
+    vertical-align: middle;
+    border: 1px solid var(--text);
+    border-radius: 4px;
+}
+
+.sw-bg {
+    background: #0b0d1a;
+}
+
+.sw-surface {
+    background: #161a2e;
+}
+
+.sw-text {
+    background: #e3e3e3;
+}
+
+.sw-accent {
+    background: #7c9cff;
+}
+
+.sw-star {
+    background: #ffd166;
+}
+
+/* ---------- Typography samples ---------- */
+.font-heading-sample {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.font-body-sample {
+    font-family: var(--font-body);
+}
+
+/* ---------- Wireframes ---------- */
+.wireframes {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.wireframes figure {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.wireframes img {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid var(--accent);
+}
+
+/* The mobile wireframe is narrow, so it is not stretched on larger screens */
+.wireframes .mobile-frame {
+    max-width: 360px;
+}
+
+figcaption {
+    font-weight: 700;
+}
+
+/*
+   Desktop overrides (768px and up)*/
+@media (min-width: 768px) {
+    .plan-section {
+        padding: 1.5rem;
+    }
+
+    /* Desktop wireframe wide, mobile wireframe narrow, side by side */
+    .wireframes {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+}

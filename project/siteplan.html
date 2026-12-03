@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Site plan for Atlas of the Universe: site name, purpose, visitor scenarios, color schema, typography and home page wireframes.">
+    <meta name="author" content="Moroni Muñoz">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="styles/siteplan.css">
+
+    <script src="scripts/common.js" defer></script>
+
+    <title>Site Plan - Atlas of the Universe</title>
+</head>
+
+<body>
+    <header>
+        <h2><img src="images/planet-icon.svg" alt="" width="24" height="24">
+            Atlas of the Universe</h2>
+        <button id="menu" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="catalog.html">Category</a></li>
+                <li><a href="logbook.html">Logbook</a></li>
+                <li><a href="#" aria-current="page">Site Plan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Site Plan</h1>
+        <p class="subtitle">Website planning document for the WDD 131 final project</p>
+
+        <section class="plan-section" aria-labelledby="site-name">
+            <h2 id="site-name">Site Name</h2>
+            <div class="brand">
+                <img src="images/planet-icon.svg" alt="Atlas of the Universe logo, a ringed planet" width="48"
+                    height="48">
+                <p>Atlas of the Universe</p>
+            </div>
+            <p>The name combines two ideas. An <em>atlas</em> is a book of maps that you can browse and
+                consult, and <em>the Universe</em> is the subject: planets, stars and galaxies. Together they tell
+                the visitor right away that this site is an organized guide to the sky. The logo is a ringed planet,
+                a simple symbol that is easy to recognize at small sizes.</p>
+            <p class="domain">Optional domain idea: atlas-universe.org</p>
+        </section>
+
+        <section class="plan-section" aria-labelledby="site-purpose">
+            <h2 id="site-purpose">Site Purpose</h2>
+            <p>The site is a small, friendly hub for people who are curious about space. It provides:</p>
+            <ul>
+                <li>A <strong>catalog</strong> of 15 objects (planets, stars and galaxies) with an image and a
+                    short fact for each one, which can be filtered by type and searched by name.</li>
+                <li>A <strong>Day Data</strong> section on the home page that shows a different object every
+                    day.</li>
+                <li>A <strong>favorites list</strong> that the visitor builds with a star button and that is
+                    remembered the next time they visit.</li>
+                <li>An <strong>observation logbook</strong>, an HTML form where the visitor records what they
+                    saw in the night sky, followed by a summary page of the saved observation.</li>
+            </ul>
+        </section>
+
+        <section class="plan-section" aria-labelledby="scenarios">
+            <h2 id="scenarios">Scenarios</h2>
+            <p>Questions that a visitor from the target audience (students, beginner stargazers and curious
+                people of any age) could ask, and the page that answers each one:</p>
+            <ol>
+                <li>“What is a curious fact about the sky that I can learn today?” Answered by the Day Data
+                    section on the home page.</li>
+                <li>“Which planets, stars or galaxies can I learn about, and how can I find one quickly?”
+                    Answered by the catalog filters and the search field.</li>
+                <li>“How can I keep a list of the objects I like so I can find them again later?” Answered by
+                    the star buttons in the catalog and the Your Favorites list on the home page.</li>
+                <li>“Where can I write down what I saw last night with my telescope or binoculars?” Answered
+                    by the observation logbook form and its summary page.</li>
+            </ol>
+        </section>
+
+        <section class="plan-section" aria-labelledby="color-schema">
+            <h2 id="color-schema">Color Schema</h2>
+            <p>The site uses a dark, night-sky theme. A deep blue background lets the images of space stand
+                out, and a single soft blue accent marks links, buttons and highlights. This plan page uses the
+                same schema as the final site.</p>
+
+            <div class="table-wrap" role="region" aria-labelledby="color-caption" tabindex="0">
+                <table>
+                    <caption id="color-caption">Colors and where they are used</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Color</th>
+                            <th scope="col">Used for</th>
+                            <th scope="col">Contrast</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row"><span class="swatch sw-bg"></span>Night blue #0b0d1a</th>
+                            <td>Page background, text on top of buttons and active filters.</td>
+                            <td>15.1:1 with the text color</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="swatch sw-surface"></span>Deep navy #161a2e</th>
+                            <td>Header, footer, cards, form and sections (used with transparency).</td>
+                            <td>13.4:1 with the text color</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="swatch sw-text"></span>Light gray #e3e3e3</th>
+                            <td>Headings, paragraphs and navigation links.</td>
+                            <td>15.1:1 on the background</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="swatch sw-accent"></span>Soft blue #7c9cff</th>
+                            <td>Links, buttons, borders, object type labels and focus outlines.</td>
+                            <td>7.4:1 on the background</td>
+                        </tr>
+                        <tr>
+                            <th scope="row"><span class="swatch sw-star"></span>Star gold #ffd166</th>
+                            <td>Favorite star when an object has been saved.</td>
+                            <td>13.4:1 on the background</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="plan-section" aria-labelledby="typography">
+            <h2 id="typography">Typography</h2>
+            <p>Two fonts from Google Fonts, each with a clear role and a generic fallback:</p>
+            <ul>
+                <li><strong>Montserrat</strong> for headings (h1, h2, h3) and the site name. It is geometric and
+                    modern, and it gives the site a clean, technical look.
+                    <p class="font-heading-sample">Explore the Universe</p>
+                </li>
+                <li><strong>Open Sans</strong> for paragraphs, navigation, forms and buttons. It is very
+                    readable on small screens.
+                    <p class="font-body-sample">Andromeda is the nearest large spiral galaxy to the Milky Way.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="plan-section" aria-labelledby="wireframes">
+            <h2 id="wireframes">Wireframes</h2>
+            <p>Layout of the home page in the desktop view (left) and the mobile view (right). The mobile design
+                comes first: sections are stacked in one column and the menu is a hamburger button. From 768px
+                the menu becomes a row, the Day Data image moves to the left of its text and the featured cards
+                share one row.</p>
+
+            <div class="wireframes">
+                <figure>
+                    <img src="images/wireframes/home-desktop.svg"
+                        alt="Desktop wireframe of the home page: header with navigation row, hero banner, Day Data card with image beside text, favorites list, three featured cards in a row and footer"
+                        width="900" height="720" loading="lazy">
+                    <figcaption>Home page, desktop view</figcaption>
+                </figure>
+                <figure class="mobile-frame">
+                    <img src="images/wireframes/home-mobile.svg"
+                        alt="Mobile wireframe of the home page: header with hamburger button, hero banner, Day Data card with image above text, favorites list, three featured cards stacked and footer"
+                        width="360" height="780" loading="lazy">
+                    <figcaption>Home page, mobile view</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Moroni Muñoz • Last modification: <span id="last-modified"></span></p>
+    </footer>
+
+</body>
+
+</html>
