@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thank you for posting your product review. See how many reviews have been completed.">
+    <meta name="author" content="Moroni Muñoz">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="styles/form.css">
+
+    <!-- FIX: the scripts were "form/scripts/..." and two of them did not exist -->
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/review.js" defer></script>
+
+    <title>Review Submitted – Moroni Muñoz</title>
+</head>
+
+<body>
+    <header class="form-header">
+        <h1>Thank You!</h1>
+    </header>
+
+    <main class="confirmation">
+        <p>Your review was submitted successfully.</p>
+        <p>Reviews completed on this device: <strong id="reviewCount">0</strong></p>
+        <a class="btn" href="form.html">Write another review</a>
+    </main>
+
+    <footer>
+        <p>🏵️🌸🌿&copy; <span id="currentyear"></span>. Moroni Muñoz. Argentina.🌿🌸🏵️</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>

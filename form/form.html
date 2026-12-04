@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="WDD 131 – Form – Moroni Muñoz - This is the form page of Moroni Muñoz, who is a student at BYU-Idaho studying web development">
-    <meta name="author" content="Franco Moroni Muñoz">
+        content="WDD 131 – Form – Moroni Muñoz - Product review form of Moroni Muñoz, a student at BYU-Idaho studying web development">
+    <meta name="author" content="Moroni Muñoz">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,69 +14,101 @@
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="form/styles/base.css">
-    <link rel="stylesheet" href="form/styles/form.css">
+    <!-- FIX: these paths were "form/styles/..." but this file is already inside the form folder -->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/layout.css">
+    <link rel="stylesheet" href="styles/form.css">
 
     <script src="scripts/getdates.js" defer></script>
-    <script src="scripts/installationdate.js" defer></script>
+    <script src="scripts/form.js" defer></script>
 
     <title>WDD 131 – Form – Moroni Muñoz</title>
 </head>
 
 <body>
-    <header>
+    <header class="form-header">
         <h1>Product Review</h1>
     </header>
+
     <main>
-        <form id="logbook-form" class="contact-form" action="logbook-review.html" method="get">
+        <!-- FIX: the action must be review.html (assignment requirement) -->
+        <form id="review-form" class="review-form" action="review.html" method="get">
 
             <div class="field">
-                <label for="object">Object observed</label>
-                <!-- The options are added by logbook.js from universeObjects -->
-                <select id="object" name="object" required></select>
+                <label for="productName">Product Name</label>
+                <!-- The options are added by form.js from the products array -->
+                <select id="productName" name="productName" required>
+                    <option value="" disabled selected>Select a Product ...</option>
+                </select>
             </div>
 
             <fieldset class="field">
                 <legend>Overall Rating</legend>
+                <!-- Same name in all radios, so only one can be chosen.
+                     The order is 5 to 1 because CSS shows it reversed (1 to 5)
+                     and that lets the stars fill up to the one you pick -->
                 <div class="stars">
-                    <input type="radio" id="fivestar" name="stars" value="5" required><label for="fivestar"></label>
-                    <input type="radio" id="fourstar" name="stars" value="4" required><label for="fourstar"></label>
-                    <input type="radio" id="threestar" name="stars" value="3" required><label for="threestar"></label>
-                    <input type="radio" id="twostar" name="stars" value="2" required><label for="twostar"></label>
-                    <input type="radio" id="onestar" name="stars" value="1" required><label for="onestar"></label>
+                    <input type="radio" id="rating5" name="rating" value="5" required>
+                    <label for="rating5"><span class="sr-only">5 stars</span></label>
+
+                    <input type="radio" id="rating4" name="rating" value="4">
+                    <label for="rating4"><span class="sr-only">4 stars</span></label>
+
+                    <input type="radio" id="rating3" name="rating" value="3">
+                    <label for="rating3"><span class="sr-only">3 stars</span></label>
+
+                    <input type="radio" id="rating2" name="rating" value="2">
+                    <label for="rating2"><span class="sr-only">2 stars</span></label>
+
+                    <input type="radio" id="rating1" name="rating" value="1">
+                    <label for="rating1"><span class="sr-only">1 star</span></label>
                 </div>
             </fieldset>
 
             <div class="field">
-                <label for="ob-date">Date of installation</label>
-                <!-- The default value and the max date are set by logbook.js -->
-                <input type="date" id="ob-date" name="date" required>
+                <label for="installDate">Date of Installation</label>
+                <input type="date" id="installDate" name="installDate" required>
             </div>
 
             <fieldset class="field">
-                <legend>What features did you find usefull in this product?</legend>
+                <legend>Which features did you find useful in the product?</legend>
+                <p class="hint">(Check all that apply)</p>
                 <div class="options">
-                    <label><input type="checkbox" name="equipment" value="Durability"> Durability</label>
-                    <label><input type="checkbox" name="equipment" value="Ease of use"> Ease of use</label>
-                    <label><input type="checkbox" name="equipment" value="Performance"> Performance</label>
-                    <label><input type="checkbox" name="equipment" value="Design"> Design</label>
+                    <!-- FIX: every checkbox now has an id, a name and a value -->
+                    <div>
+                        <input type="checkbox" id="durability" name="features" value="durability">
+                        <label for="durability">Durability</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="easeOfUse" name="features" value="ease-of-use">
+                        <label for="easeOfUse">Ease of Use</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="performance" name="features" value="performance">
+                        <label for="performance">Performance</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="design" name="features" value="design">
+                        <label for="design">Design</label>
+                    </div>
                 </div>
             </fieldset>
 
             <div class="field">
-                <label for="message">Comments (optional)</label>
-                <textarea id="message" name="message" rows="4" maxlength="300"
-                    placeholder="What did you see?"></textarea>
+                <label for="writtenReview">Written Review <span class="optional">(Optional)</span></label>
+                <textarea id="writtenReview" name="writtenReview" rows="5"></textarea>
             </div>
 
             <div class="field">
-                <label for="name">Your name (optional)</label>
-                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name">
+                <label for="userName">Your Name <span class="optional">(Optional)</span></label>
+                <input type="text" id="userName" name="userName" autocomplete="name">
             </div>
 
-            <button type="submit">Record observation</button>
+            <!-- FIX: the assignment asks for an input of type submit -->
+            <input type="submit" value="Post Review">
         </form>
     </main>
+
     <footer>
         <p>🏵️🌸🌿&copy; <span id="currentyear"></span>. Moroni Muñoz. Argentina.🌿🌸🏵️</p>
         <p id="lastModified"></p>
