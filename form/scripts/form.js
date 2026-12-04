@@ -43,3 +43,6 @@ function getToday() {
 }
 
 dateInput.max = getToday();
+
+// Set the default value to today, so the user doesn't have to change it if they installed it today.
+dateInput.value = getToday();
