@@ -1,32 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="WDD 131 – Form – Moroni Muñoz - This is the form page of Moroni Muñoz, who is a student at BYU-Idaho studying web development">
     <meta name="author" content="Franco Moroni Muñoz">
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap"
         rel="stylesheet">
-    
-    <link rel="stylesheet" href="form/form.css">
-    <link rel="stylesheet" href="form/base.css">
-    
-    <script src="form/getdates.js" defer></script>
-    <script src="form/installationdate.js" defer></script>
+
+    <link rel="stylesheet" href="form/styles/base.css">
+    <link rel="stylesheet" href="form/styles/form.css">
+
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/installationdate.js" defer></script>
 
     <title>WDD 131 – Form – Moroni Muñoz</title>
 </head>
+
 <body>
     <header>
         <h1>Product Review</h1>
     </header>
     <main>
         <form id="logbook-form" class="contact-form" action="logbook-review.html" method="get">
-        
+
             <div class="field">
                 <label for="object">Object observed</label>
                 <!-- The options are added by logbook.js from universeObjects -->
@@ -34,41 +37,43 @@
             </div>
 
             <fieldset class="field">
-                <legend>Rating (1 = poor, 5 = excellent)</legend>
-                <div class="options">
-                    <label><input type="radio" name="rating" value="1" required> 1</label>
-                    <label><input type="radio" name="rating" value="2" required> 2</label>
-                    <label><input type="radio" name="rating" value="3" required> 3</label>
-                    <label><input type="radio" name="rating" value="4" required> 4</label>
-                    <label><input type="radio" name="rating" value="5" required> 5</label>
+                <legend>Overall Rating</legend>
+                <div class="stars">
+                    <input type="radio" id="fivestar" name="stars" value="5" required><label for="fivestar"></label>
+                    <input type="radio" id="fourstar" name="stars" value="4" required><label for="fourstar"></label>
+                    <input type="radio" id="threestar" name="stars" value="3" required><label for="threestar"></label>
+                    <input type="radio" id="twostar" name="stars" value="2" required><label for="twostar"></label>
+                    <input type="radio" id="onestar" name="stars" value="1" required><label for="onestar"></label>
                 </div>
             </fieldset>
-        
+
             <div class="field">
-                <label for="ob-date">Observation date</label>
+                <label for="ob-date">Date of installation</label>
                 <!-- The default value and the max date are set by logbook.js -->
                 <input type="date" id="ob-date" name="date" required>
             </div>
-        
+
             <fieldset class="field">
-                <legend>Equipment used</legend>
+                <legend>What features did you find usefull in this product?</legend>
                 <div class="options">
-                    <label><input type="checkbox" name="equipment" value="Naked eye"> Naked eye</label>
-                    <label><input type="checkbox" name="equipment" value="Binoculars"> Binoculars</label>
-                    <label><input type="checkbox" name="equipment" value="Telescope"> Telescope</label>
+                    <label><input type="checkbox" name="equipment" value="Durability"> Durability</label>
+                    <label><input type="checkbox" name="equipment" value="Ease of use"> Ease of use</label>
+                    <label><input type="checkbox" name="equipment" value="Performance"> Performance</label>
+                    <label><input type="checkbox" name="equipment" value="Design"> Design</label>
                 </div>
             </fieldset>
-        
+
             <div class="field">
                 <label for="message">Comments (optional)</label>
-                <textarea id="message" name="message" rows="4" maxlength="300" placeholder="What did you see?"></textarea>
+                <textarea id="message" name="message" rows="4" maxlength="300"
+                    placeholder="What did you see?"></textarea>
             </div>
-        
+
             <div class="field">
                 <label for="name">Your name (optional)</label>
                 <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name">
             </div>
-        
+
             <button type="submit">Record observation</button>
         </form>
     </main>
@@ -77,4 +82,5 @@
         <p id="lastModified"></p>
     </footer>
 </body>
+
 </html>

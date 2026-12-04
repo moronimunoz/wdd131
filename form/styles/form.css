@@ -11,6 +11,7 @@
     padding: 1.5rem;
     background: var(--surface);
     border-radius: 12px;
+    justify-self: center;
 }
 
 /* One block per field (label + control) */
@@ -62,6 +63,43 @@ legend {
     outline: 2px solid var(--accent);
 }
 
+/* Checkboxes and radio buttons in a row that wraps on small screens */
+/* stars */
+input[type="radio"] {
+    display: none;
+    position: relative;
+    caret-color: rgba(0, 0, 0, 0);
+}
+
+.stars {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: left;
+}
+
+.stars>label {
+    color: gold;
+    width: 30px;
+    height: 30px;
+    font-size: 2rem;
+    margin-left: 5px;
+    display: flex;
+    align-items: center;
+    caret-color: rgba(0, 0, 0, 0);
+    /* remove blinking cursor*/
+}
+
+.stars>label:hover {
+    color: var(--accent);
+}
+
+.stars>label::before {
+    content: "\2606";
+}
+
+.stars input:checked~label::before {
+    content: "\2605";
+}
 /* Checkboxes and radio buttons in a row that wraps on small screens */
 .options {
     display: flex;
